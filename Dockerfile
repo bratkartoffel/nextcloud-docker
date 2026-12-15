@@ -14,6 +14,7 @@ RUN apk upgrade --no-cache \
 	nextcloud${NC_VERS} \
 	nextcloud${NC_VERS}-activity \
 	nextcloud${NC_VERS}-app_api \
+	nextcloud${NC_VERS}-appstore \
 	nextcloud${NC_VERS}-cloud_federation_api \
 	nextcloud${NC_VERS}-comments \
 	nextcloud${NC_VERS}-default-apps \
