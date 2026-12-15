@@ -49,8 +49,10 @@ if [ "$(id -u)" -eq 0 ]; then
   addgroup -g "$APP_GID" "$APP_GROUP"
   adduser -HD -h "$APP_HOMEDIR" -s /bin/ash -G "$APP_GROUP" -u "$APP_UID" -k /dev/null "$APP_USER"
 
-  echo ">> Installing crontab"
-  mv -v /etc/crontabs/root /etc/crontabs/"$APP_USER"
+  if [ -e /etc/crontabs/root ]; then
+    echo ">> Installing crontab"
+    mv -v /etc/crontabs/root /etc/crontabs/"$APP_USER"
+  fi
 
   echo ">> installing configuration"
   if [ -n "$PHP_VERS" ]; then
