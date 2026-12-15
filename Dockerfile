@@ -1,6 +1,6 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
-ENV NC_VERS=33 PHP_VERS=85
+ENV NC_VERS=34 PHP_VERS=85
 
 # upgrade system / install apache
 RUN apk upgrade --no-cache \
